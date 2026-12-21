@@ -1,6 +1,6 @@
 # Arduino Coding
 
->All Arduino IDE sketches that I got since Grade 9.
+>All Arduino IDE sketches that I got since Grade 9. No, I am not renaming some of the folders; the gibberish that was set is the gibberish you and I will get.
 
 ---
 
