@@ -4,9 +4,9 @@
 
 ---
 
-## About Me
+## Honorable Mentions
 
-Hi! I'm Jan. I am an 18-year-old who loves solving problems and creating stuff in general - like from ideas, whether it's art, music, robotics, or a video game. I hope to pursue Robotics Engineering in college.
+Big thanks to Sir Rion for majority of the codes, and for the workshop that basically became 1-one-1 tutoring. Also to Sir Kibs for helping me understand the sacrilegious language of Java. <3
 
 ---
 
